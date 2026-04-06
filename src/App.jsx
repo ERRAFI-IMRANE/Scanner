@@ -33,9 +33,6 @@ export default function App() {
         top: 0,
         zIndex: 100,
       }}>
-        <div style={{ color: "#fff", fontSize: "20px" }}>
-          AXA App
-        </div>
 
         <div style={{ display: "flex", gap: "10px" }}>
           <Link to="/" style={linkStyle("/")}>
